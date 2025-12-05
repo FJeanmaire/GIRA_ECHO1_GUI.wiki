@@ -28,3 +28,6 @@ L’application communique via USB avec le Contrôleur MIDI.
 ## Installation du logiciel de paramétrage GIRA Config
 
 → Voir : [[Installation Gira Config]]
+
+## Utilisation de l'application GIRA Config 
+

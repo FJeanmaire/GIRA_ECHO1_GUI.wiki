@@ -23,5 +23,5 @@
 - 📜 [Liste complète des CC](https://github.com/FJeanmaire/GIRA_ECHO1_FIRMWARE/wiki/Liste-complète-des-CC)
 
 ## 🛠️ Mise à jour & Maintenance
-- ⬆️ [Mise à jour du contrôleur MIDI GIRA](https://github.com/FJeanmaire/GIRA_ECHO1_FIRMWARE/wiki/Mise-à-jour-du-contrôleur-MIDI-GIRA)
+- ⬆️ [Mise à jour du contrôleur MIDI GIRA](https://github.com/FJeanmaire/GIRA_ECHO1_FIRMWARE/wiki/Mise-à-jour-du-contrôleur-MIDI-GIRA-ÉCHO-1)
 - ⬆️ [Mise à jour de l'application GIRA Config](Mise-%C3%A0-jour-de-l'application-GIRA-Config)

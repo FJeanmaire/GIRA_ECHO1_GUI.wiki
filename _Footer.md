@@ -7,6 +7,9 @@
 - [🔌 Connectique](https://github.com/FJeanmaire/GIRA_ECHO1_FIRMWARE/wiki/Connectique)
 
 ✨ *Merci d’utiliser GIRA. Bonne création !*
+
 🤝 Contribuer : Proposez des améliorations
+
 ⭐ Si vous aimez GIRA, partagez-le autour de vous !  
+
 🎚️ *Play. Map. Create.* 

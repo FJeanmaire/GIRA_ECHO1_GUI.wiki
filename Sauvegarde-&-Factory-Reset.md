@@ -29,5 +29,5 @@ Comportement :
 2. Effacement total de la mémoire 
 3. Redémarrage  
 
-→ Il est nécessaire de reconnecter le Contrôleur MIDI GIRA ÉCHO 1 à l'application GIRA Config après un retour aux paramètres d'usine. 
+→ Il est nécessaire de **reconnecter le Contrôleur MIDI GIRA ÉCHO 1** à l'application GIRA Config après un retour aux paramètres d'usine. 
 

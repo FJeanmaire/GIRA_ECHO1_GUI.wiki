@@ -28,8 +28,8 @@ L’application communique via USB avec le Contrôleur MIDI.
 ## Démarrage du logiciel de paramétrage GIRA Config
 
 * Télécharger le fichier d'installation :
-> * Windows : [GiraConfig.exe](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/releases/download/1.0.0/GiraConfig.exe)
-> * Mac : [GiraConfig.app.zip](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/releases/download/1.0.0/GiraConfig.app.zip)
+> * Windows : [GiraConfig.exe](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/releases/download/1.0.0/GiraConfig.exe) (V1.0.0)
+> * Mac : [GiraConfig.app.zip](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/releases/download/1.0.0/GiraConfig.app.zip) (V1.0.0)
 
 * Lancer le logiciel :
 > * Windows : Lancer le fichier `GiraConfig.exe` puis suivre la procédure d'installation

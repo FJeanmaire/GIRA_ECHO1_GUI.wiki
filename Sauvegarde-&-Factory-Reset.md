@@ -3,6 +3,7 @@
 L'application GIRA Config vous permet de sauvegarder un nombre illimité de configuration de votre Contrôleur MIDI GIRA ÉCHO 1 pour pouvoir les réutiliser par la suite. 
 
 Menu : `FILE` → `Save Settings` : Création d'un fichier de sauvegarde
+
 Menu : `FILE` → `Load Settings` : Chargement d'un fichier de sauvegarde
 
 ---

@@ -27,12 +27,15 @@ L’application communique via USB avec le Contrôleur MIDI.
 
 ## Démarrage du logiciel de paramétrage GIRA Config
 
-* Télécharger le fichier d'installation :
+* Télécharge le fichier d'installation :
 > * Windows : [GiraConfig.exe](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/releases/download/1.0.0/GiraConfig.exe) (V1.0.0)
 > * Mac : [GiraConfig.app.zip](https://github.com/FJeanmaire/GIRA_ECHO1_GUI/releases/download/1.0.0/GiraConfig.app.zip) (V1.0.0)
 
 * Lancer le logiciel :
-> * Windows : Lancer le fichier `GiraConfig.exe` puis suivre la procédure d'installation
+> * Windows : Lance le fichier `GiraConfig.exe` puis suis la procédure d'installation
 > * Mac : 
->> * Ouvrir `GiraConfig.app.zip` afin d'en extraire l'applicatif `GiraConfig.app`
->> * Lancer `GiraConfig.app`
+>> * Ouvre `GiraConfig.app.zip` afin d'en extraire l'applicatif `GiraConfig.app`
+>> * Lance `GiraConfig.app` → Tu verras un message de sécurité **Impossible d'ouvrir "GiraConfig" car le développeur ne peut pas être vérifié.**
+>> * Clique sur **Annuler**
+>> * Sur ton mac, va dans **Sécurité et Confidentialité** → En bas de page, tu verras un message **L'utilisation de "GiraConfig" est bloquée car l'application provient d'un développeur non identifié.**
+>> * Clique sur **Ouvrir quand même** → Tu peux maintenant utiliser l'application **GIRA Config**

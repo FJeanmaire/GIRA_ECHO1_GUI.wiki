@@ -39,5 +39,5 @@ GIRA est un contrôleur MIDI compact et puissant, conçu pour une utilisation av
 - [Encoders & Banks](https://github.com/FJeanmaire/GIRA_ECHO1_FIRMWARE/wiki/Encoders-&-Banks)
 - [LED Rings](https://github.com/FJeanmaire/GIRA_ECHO1_FIRMWARE/wiki/LED-Rings)
 - [[Sauvegarde & Factory Reset]]
-- [[Mise à jour du contrôleur MIDI GIRA ÉCHO 1]]
+- [Mise à jour du contrôleur MIDI GIRA ÉCHO 1](https://github.com/FJeanmaire/GIRA_ECHO1_FIRMWARE/wiki/Mise-%C3%A0-jour-du-contr%C3%B4leur-MIDI-GIRA-%C3%89CHO-1)
 - [[Mise à jour de l'application GIRA Config]]
